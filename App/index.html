@@ -3,23 +3,146 @@
 <head>
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<title>Назва сторінки</title>
+	<title>Гімназія №16 — Головна</title>
 </head>
 <body>
 	<header>
-		<a href="index.html"><img src="images\logo.png" alt="Логотип" width="150" height="150"></a>
-        <a href="news.html">Новини</a>
-		<a href="about.html">Про нас</a>
+		<div>
+			<a href="index.html">
+				<img src="images/logo.png" alt="Логотип гімназії №16" width="48" height="48">
+				<strong>Гімназія №16</strong>
+				<span>м. Луцьк</span>
+			</a>
+		</div>
+
+		<nav aria-label="Основна навігація">
+			<ul>
+				<li><a href="index.html" aria-current="page">Головна</a></li>
+				<li><a href="news.html">Новини</a></li>
+				<li><a href="announcements.html">Оголошення</a></li>
+				<li><a href="clubs.html">Гуртки</a></li>
+				<li><a href="classes.html">Класи</a></li>
+			</ul>
+		</nav>
+
+		<a href="login.html">Увійти</a>
 	</header>
 
 	<main>
-		<h1>Все шкільне життя в одному місці</h1>
-        <span>Новини, оголошення, розклад класів і гуртки за інтересами.
-Сайт для учнів, батьків і вчителів Ліцею №14.</span>
+		<section aria-labelledby="hero-title">
+			<p>2026/2027 навчальний рік</p>
+			<h1 id="hero-title">Все шкільне життя — в одному місці</h1>
+			<p>Новини, оголошення, розклад класів і гуртки за інтересами. Сайт для учнів, батьків і вчителів Ліцею №14.</p>
+			<p>
+				<a href="#latest-news">Останні новини</a>
+				<a href="#clubs">Гуртки за інтересами</a>
+			</p>
+		</section>
+
+		<section id="latest-news" aria-labelledby="news-title">
+			<h2 id="news-title">Останні новини</h2>
+			<a href="news.html">Усі новини &rarr;</a>
+
+			<article>
+				<p>Навчання</p>
+				<h3><a href="news.html">Розклад проведення олімпіад на жовтень</a></h3>
+				<p>Затверджено графік шкільних олімпіад з математики, фізики та української мови.</p>
+				<time datetime="2026-09-15">15 вересня 2026</time>
+			</article>
+
+			<article>
+				<p>Спорт</p>
+				<h3><a href="news.html">Збірна школи здобула 2 місце на районних змаганнях</a></h3>
+				<p>Вітаємо команду з волейболу — попереду обласний етап змагань.</p>
+				<time datetime="2026-09-12">12 вересня 2026</time>
+			</article>
+
+			<article>
+				<p>Гуртки</p>
+				<h3><a href="news.html">Стартував набір у гурток «Основи програмування»</a></h3>
+				<p>Цьогоріч учасники розробляють сайт школи на Vue та Python.</p>
+				<time datetime="2026-09-08">8 вересня 2026</time>
+			</article>
+		</section>
+
+		<section id="announcements" aria-labelledby="announcements-title">
+			<h2 id="announcements-title">Оголошення</h2>
+			<a href="announcements.html">Усі оголошення &rarr;</a>
+
+			<ul>
+				<li>
+					<span>Терміново</span>
+					<strong>Батьківські збори 9-х класів — 20 вересня о 18:00</strong>
+					<time datetime="2026-09-17">17.09</time>
+				</li>
+				<li>
+					<span>Батькам</span>
+					<strong>Оплата підручників — деталі у класних керівників</strong>
+					<time datetime="2026-09-14">14.09</time>
+				</li>
+				<li>
+					<span>Загальне</span>
+					<strong>Графік чергування по школі на вересень оновлено</strong>
+					<time datetime="2026-09-10">10.09</time>
+				</li>
+			</ul>
+		</section>
+
+		<section id="clubs" aria-labelledby="clubs-title">
+			<h2 id="clubs-title">Гуртки за інтересами</h2>
+			<a href="clubs.html">Усі гуртки &rarr;</a>
+
+			<article>
+				<h3><a href="clubs.html">Основи програмування</a></h3>
+				<p>Пн, Ср &middot; 15:00 &middot; Кабінет 204</p>
+			</article>
+
+			<article>
+				<h3><a href="clubs.html">Театральна студія</a></h3>
+				<p>Вт, Чт &middot; 14:30 &middot; Актова зала</p>
+			</article>
+
+			<article>
+				<h3><a href="clubs.html">Шаховий клуб</a></h3>
+				<p>Пт &middot; 15:30 &middot; Бібліотека</p>
+			</article>
+		</section>
+
+		<section id="classes" aria-labelledby="classes-title">
+			<h2 id="classes-title">Класи</h2>
+			<ul>
+				<li><a href="classes.html">9-А</a></li>
+				<li><a href="classes.html">9-Б</a></li>
+				<li><a href="classes.html">8-А</a></li>
+				<li><a href="classes.html">8-Б</a></li>
+			</ul>
+		</section>
 	</main>
 
 	<footer>
-		<p>&copy; 2026</p>
+		<div>
+			<h2>Гімназія №16</h2>
+			<address>вул. Корольова, 7, м. Луцьк</address>
+		</div>
+
+		<nav aria-label="Розділи сайту">
+			<h3>Розділи</h3>
+			<ul>
+				<li><a href="news.html">Новини</a></li>
+				<li><a href="clubs.html">Гуртки</a></li>
+				<li><a href="classes.html">Класи</a></li>
+			</ul>
+		</nav>
+
+		<div>
+			<h3>Контакти</h3>
+			<address>
+				<p><a href="tel:+380330000000">+380 33 000 0000</a></p>
+				<p><a href="mailto:info@school16.ua">info@school16.ua</a></p>
+			</address>
+		</div>
+
+		<p>&copy; 2026 Гімназія №16</p>
 	</footer>
 </body>
 </html>
